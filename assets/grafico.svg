@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="352" viewBox="0 0 820 352">
+<rect width="100%" height="100%" fill="#f3e7d3"/>
+<text x="28" y="40" font-family="monospace" font-size="22" font-weight="bold" fill="#4a3220">ARA 542 · volume por cômodo</text>
+<text x="28" y="64" font-family="monospace" font-size="13" fill="#7a5c3e">demo · 8 caixas · 0,33 m³ · 93 kg</text>
+<text x="28" y="114" font-family="monospace" font-size="14" fill="#4a3220">quarto</text>
+<rect x="210" y="92" width="440.0" height="30" fill="#c89b62" stroke="#8a6238" stroke-width="2"/>
+<line x1="430" y1="92" x2="430" y2="122" stroke="#e8dcc4" stroke-width="6"/>
+<text x="660.0" y="112" font-family="monospace" font-size="13" fill="#4a3220">100 L · 2 caixa(s)</text>
+<text x="28" y="166" font-family="monospace" font-size="14" fill="#4a3220">cozinha</text>
+<rect x="210" y="144" width="396.0" height="30" fill="#c89b62" stroke="#8a6238" stroke-width="2"/>
+<line x1="408" y1="144" x2="408" y2="174" stroke="#e8dcc4" stroke-width="6"/>
+<text x="616.0" y="164" font-family="monospace" font-size="13" fill="#4a3220">90 L · 2 caixa(s)</text>
+<text x="28" y="218" font-family="monospace" font-size="14" fill="#4a3220">escritório</text>
+<rect x="210" y="196" width="286.0" height="30" fill="#c89b62" stroke="#8a6238" stroke-width="2"/>
+<line x1="353" y1="196" x2="353" y2="226" stroke="#e8dcc4" stroke-width="6"/>
+<text x="506.0" y="216" font-family="monospace" font-size="13" fill="#4a3220">65 L · 2 caixa(s)</text>
+<text x="28" y="270" font-family="monospace" font-size="14" fill="#4a3220">sala</text>
+<rect x="210" y="248" width="264.0" height="30" fill="#c89b62" stroke="#8a6238" stroke-width="2"/>
+<line x1="342" y1="248" x2="342" y2="278" stroke="#e8dcc4" stroke-width="6"/>
+<text x="484.0" y="268" font-family="monospace" font-size="13" fill="#4a3220">60 L · 1 caixa(s)</text>
+<text x="28" y="322" font-family="monospace" font-size="14" fill="#4a3220">área de serviço</text>
+<rect x="210" y="300" width="66.0" height="30" fill="#c89b62" stroke="#8a6238" stroke-width="2"/>
+<line x1="243" y1="300" x2="243" y2="330" stroke="#e8dcc4" stroke-width="6"/>
+<text x="286.0" y="320" font-family="monospace" font-size="13" fill="#4a3220">15 L · 1 caixa(s)</text>
+</svg>
