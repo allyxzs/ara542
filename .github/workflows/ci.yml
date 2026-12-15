@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara542
+          ./bin/ara542 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara542 demo
+      - name: Exemplo e gráfico determinístico
+        run: |
+          ./bin/ara542 planejar exemplo/mudanca.json
+          ./bin/ara542 grafico > /tmp/ara542-grafico.svg
+          diff assets/grafico.svg /tmp/ara542-grafico.svg
