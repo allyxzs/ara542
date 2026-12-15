@@ -1,0 +1,38 @@
+{
+  "itens": [
+    {
+      "nome": "Panelas e frigideiras",
+      "comodo": "cozinha",
+      "volumeL": 28,
+      "pesoKg": 9
+    },
+    {
+      "nome": "Pratos e copos",
+      "comodo": "cozinha",
+      "volumeL": 22,
+      "pesoKg": 6,
+      "fragil": true,
+      "prioridade": 1
+    },
+    {
+      "nome": "Livros",
+      "comodo": "escritório",
+      "volumeL": 35,
+      "pesoKg": 18
+    },
+    {
+      "nome": "Monitor e cabos",
+      "comodo": "escritório",
+      "volumeL": 18,
+      "pesoKg": 5,
+      "fragil": true,
+      "prioridade": 1
+    },
+    {
+      "nome": "Roupas do guarda-roupa",
+      "comodo": "quarto",
+      "volumeL": 55,
+      "pesoKg": 12
+    }
+  ]
+}
